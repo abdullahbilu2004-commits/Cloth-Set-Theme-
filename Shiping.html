@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Bag | Store</title>
+<link rel="stylesheet" href="shiping.css">
+</head>
+<body>
+
+
+    
+<header class="navbar">
+  <div class="nav-left">
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#">Collections</a>
+      <a href="#">New</a>
+    </nav>
+  </div>
+
+  <div class="nav-right">
+    <span class="icon-circle">&#9825;</span>
+    <a href="cart.html" class="cart-pill">Cart <span class="cart-icon">&#128717;</span></a>
+    <span class="icon-circle">&#128100;</span>
+  </div>
+</header>
+
+<main class="cart-wrap">
+
+  <div class="cart-tabs">
+    <span class="tab active" data-tab="bag">Shopping Bag</span>
+    <span class="tab" data-tab="fav"><span class="heart-sm">&#9825;</span> Favourites</span>
+  </div>
+
+  <div class="cart-grid">
+
+    <!-- ===== LEFT: Bag items ===== -->
+    <section class="bag-items" id="bagItems">
+      <!-- JS yahan localStorage cart se items render karega -->
+    </section>
+
+    <!-- ===== RIGHT: Order summary ===== -->
+    <aside class="order-summary-box">
+      <h3>Order Summary</h3>
+
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="sumSubtotal">$0</span>
+      </div>
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span id="sumShipping">$0</span>
+      </div>
+
+      <div class="summary-total">
+        <span>Total <small>(Tax incl.)</small></span>
+        <span id="sumTotal">$0</span>
+      </div>
+
+      <label class="terms-check">
+        <input type="checkbox" id="termsCheck">
+        <span>I agree to the Terms and Conditions</span>
+      </label>
+
+      <button class="continue-btn" id="continueBtn">Continue</button>
+    </aside>
+
+  </div>
+
+</main>
+
+
+</body>
+</html>

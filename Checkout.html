@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | Store</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="checkout.css">
+</head>
+<body class="checkout-body">
+
+<div class="checkout-wrap">
+
+  <a href="index.html" class="back-arrow" id="backArrow">&#8592;</a>
+
+  <div class="checkout-grid">
+
+    <!-- ===== LEFT: Form ===== -->
+    <div class="checkout-form">
+      <h1 class="checkout-title">CHECKOUT</h1>
+
+      <div class="checkout-tabs">
+        <span class="tab active" data-tab="information">Information</span>
+        <span class="tab" data-tab="shipping">Shipping</span>
+        <span class="tab" data-tab="payment">Payment</span>
+      </div>
+
+      <form id="checkoutForm">
+
+        <section class="form-section">
+          <h2>Contact Info</h2>
+          <div class="field-col">
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone">
+          </div>
+        </section>
+
+        <section class="form-section">
+          <h2>Shipping Address</h2>
+          <div class="field-row">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+          </div>
+
+          <div class="field-col">
+            <div class="select-wrap">
+              <select required>
+                <option value="" disabled selected>Country</option>
+                <option>Pakistan</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>United Arab Emirates</option>
+                <option>Canada</option>
+              </select>
+              <span class="select-arrow">&#9662;</span>
+            </div>
+
+            <input type="text" placeholder="State / Region">
+            <input type="text" placeholder="Address" required>
+          </div>
+
+          <div class="field-row">
+            <input type="text" placeholder="City" required>
+            <input type="text" placeholder="Postal Code">
+          </div>
+        </section>
+
+        <button type="submit" class="shipping-btn">
+          <span>Shipping</span>
+          <span class="arrow">&#8594;</span>
+        </button>
+
+      </form>
+    </div>
+
+    <!-- ===== RIGHT: Order summary ===== -->
+    <aside class="order-summary">
+      <div class="order-head">
+        <h3>Your Order</h3>
+        <span class="order-count" id="orderCount">(0)</span>
+      </div>
+
+      <div class="order-items" id="orderItems">
+        <!-- JS se cart items yahan render honge -->
+        <p class="empty-cart-msg" id="emptyCartMsg">Your cart is empty. <a href="index.html">Go back to shop</a></p>
+      </div>
+
+      <div class="order-totals">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <span id="subtotalVal">$ 0.00</span>
+        </div>
+        <div class="total-row muted">
+          <span>Shipping</span>
+          <span>Calculated at next step</span>
+        </div>
+      </div>
+
+      <div class="order-total-final">
+        <span>Total</span>
+        <span id="totalVal">$ 0.00</span>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<script src="checkout.js"></script>
+</body>
+</html>

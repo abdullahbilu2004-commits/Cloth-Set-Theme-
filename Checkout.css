@@ -1,0 +1,749 @@
+/* =========================================
+   CHECKOUT PAGE
+========================================= */
+
+.checkout-body {
+    background: var(--bg);
+    min-height: 100vh;
+}
+
+/* =========================================
+   MAIN WRAPPER
+========================================= */
+
+.checkout-wrap {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 35px 40px 100px;
+}
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    font-size: 18px;
+    line-height: 1;
+
+    color: var(--ink);
+    text-decoration: none;
+
+    border: 1px solid var(--line);
+    border-radius: 50%;
+
+    margin-bottom: 45px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.back-arrow:hover {
+    background: var(--ink);
+    color: #fff;
+    border-color: var(--ink);
+    transform: translateX(-2px);
+}
+
+/* =========================================
+   CHECKOUT GRID
+========================================= */
+
+.checkout-grid {
+    width: 100%;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 90px;
+
+    flex-wrap: nowrap;
+}
+
+/* =========================================
+   LEFT - CHECKOUT FORM
+========================================= */
+
+.checkout-form {
+    flex: 1;
+    min-width: 0;
+    max-width: 600px;
+}
+
+.checkout-title {
+    margin: 0 0 28px;
+
+    font-size: 32px;
+    line-height: 1.2;
+
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    color: var(--ink);
+}
+
+/* =========================================
+   TABS
+========================================= */
+
+.checkout-tabs {
+    display: flex;
+    align-items: center;
+
+    gap: 32px;
+
+    padding-bottom: 15px;
+    margin-bottom: 35px;
+
+    border-bottom: 1px solid var(--line);
+}
+
+.checkout-tabs .tab {
+    position: relative;
+
+    font-size: 12px;
+    line-height: 1;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    color: var(--muted);
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: color 0.2s ease;
+}
+
+.checkout-tabs .tab:hover {
+    color: var(--ink);
+}
+
+.checkout-tabs .tab.active {
+    color: var(--ink);
+}
+
+.checkout-tabs .tab.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -16px;
+
+    width: 100%;
+    height: 2px;
+
+    background: var(--ink);
+}
+
+/* =========================================
+   FORM SECTIONS
+========================================= */
+
+.form-section {
+    margin-bottom: 32px;
+}
+
+.form-section h2 {
+    margin: 0 0 15px;
+
+    font-size: 12px;
+    line-height: 1.3;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    font-weight: 700;
+
+    color: var(--ink);
+}
+
+/* =========================================
+   FIELD COLUMNS
+========================================= */
+
+.field-col {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+/* =========================================
+   FIELD ROW
+========================================= */
+
+.field-row {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 12px;
+}
+
+.field-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+/* =========================================
+   INPUTS & SELECT
+========================================= */
+
+.checkout-form input,
+.checkout-form select {
+    width: 100%;
+    height: 48px;
+
+    padding: 0 15px;
+
+    border: 1px solid gray;
+    border-radius: var(--radius);
+
+    background: #fff;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    color: var(--ink);
+
+    outline: none;
+
+    appearance: none;
+
+    box-shadow: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+/* Placeholder */
+
+.checkout-form input::placeholder {
+    color: #999;
+}
+
+/* Hover */
+
+.checkout-form input:hover,
+.checkout-form select:hover {
+    border-color: #bdbdbd;
+}
+
+/* Focus / Click */
+
+.checkout-form input:focus,
+.checkout-form select:focus {
+    border: 1px solid var(--ink);
+    outline: none;
+
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.04);
+}
+
+/* =========================================
+   SELECT
+========================================= */
+
+.select-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.select-wrap select {
+    cursor: pointer;
+
+    padding-right: 42px;
+}
+
+.select-wrap select:invalid {
+    color: #999;
+}
+
+.select-arrow {
+    position: absolute;
+
+    right: 16px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 11px;
+
+    color: var(--muted);
+
+    pointer-events: none;
+}
+/* =========================================
+   SHIPPING BUTTON
+========================================= */
+
+.shipping-btn {
+    width: 100%;
+    height: 50px;
+
+    margin-top: 8px;
+    padding: 0 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: var(--panel);
+
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+
+    color: var(--ink);
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.shipping-btn:hover {
+    background: var(--ink);
+    color: #fff;
+    border-color: var(--ink);
+}
+
+.shipping-btn:active {
+    transform: translateY(1px);
+}
+
+.shipping-btn .arrow {
+    font-size: 16px;
+
+    transition: transform 0.2s ease;
+}
+
+.shipping-btn:hover .arrow {
+    transform: translateX(4px);
+}
+
+/* =========================================
+   RIGHT - ORDER SUMMARY
+========================================= */
+
+.order-summary {
+    width: 380px;
+    flex-shrink: 0;
+
+    background: var(--panel);
+
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+
+    padding: 26px;
+}
+
+/* =========================================
+   ORDER HEADER
+========================================= */
+
+.order-head {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 24px;
+}
+
+.order-head h3 {
+    margin: 0;
+
+    font-size: 11px;
+    line-height: 1;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    font-weight: 700;
+
+    color: var(--ink);
+}
+
+.order-count {
+    font-size: 11px;
+
+    color: #3d6bff;
+
+    font-weight: 600;
+}
+
+/* =========================================
+   ORDER ITEMS
+========================================= */
+
+.order-items {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+/* =========================================
+   SINGLE ORDER ITEM
+========================================= */
+
+.order-item {
+    display: flex;
+
+    gap: 14px;
+
+    width: 100%;
+}
+
+/* =========================================
+   PRODUCT IMAGE
+========================================= */
+
+.order-item .item-thumb {
+    width: 68px;
+    height: 80px;
+
+    flex-shrink: 0;
+
+    background: #eceae6;
+
+    overflow: hidden;
+
+    border-radius: var(--radius);
+}
+
+.order-item .item-thumb img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+/* =========================================
+   ITEM INFORMATION
+========================================= */
+
+.order-item .item-info {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.order-item .item-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+.order-item .item-name {
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: var(--ink);
+
+    line-height: 1.4;
+}
+
+.order-item .item-change {
+    flex-shrink: 0;
+
+    font-size: 11px;
+
+    color: #3d6bff;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    transition: opacity 0.2s ease;
+}
+
+.order-item .item-change:hover {
+    opacity: 0.7;
+}
+
+.order-item .item-variant {
+    font-size: 12px;
+
+    color: var(--muted);
+
+    line-height: 1.4;
+}
+
+.order-item .item-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: auto;
+}
+
+.order-item .item-qty {
+    font-size: 12px;
+
+    color: #3d6bff;
+
+    font-weight: 600;
+}
+
+.order-item .item-price {
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: var(--ink);
+}
+
+/* =========================================
+   EMPTY CART
+========================================= */
+
+.empty-cart-msg {
+    margin: 0;
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+    line-height: 1.6;
+}
+
+.empty-cart-msg a {
+    color: #3d6bff;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.empty-cart-msg a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   ORDER TOTALS
+========================================= */
+
+.order-totals {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    padding-top: 17px;
+
+    border-top: 1px solid var(--line);
+}
+
+.total-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    font-size: 13px;
+
+    color: var(--ink);
+}
+
+.total-row span:last-child {
+    text-align: right;
+}
+
+.total-row.muted span:last-child {
+    color: var(--muted);
+
+    font-size: 12px;
+}
+
+/* =========================================
+   FINAL TOTAL
+========================================= */
+
+.order-total-final {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 17px;
+
+    padding-top: 17px;
+
+    border-top: 1px solid var(--line);
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    color: var(--ink);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .checkout-grid {
+        gap: 45px;
+    }
+
+    .order-summary {
+        width: 340px;
+    }
+
+    .checkout-form {
+        max-width: 100%;
+    }
+}
+
+/* =========================================
+   MOBILE / TABLET
+========================================= */
+
+@media (max-width: 850px) {
+
+    .checkout-wrap {
+        padding: 28px 24px 70px;
+    }
+
+    .checkout-grid {
+        flex-direction: column;
+
+        gap: 45px;
+    }
+
+    .checkout-form {
+        width: 100%;
+        max-width: none;
+    }
+
+    .order-summary {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .checkout-wrap {
+        padding: 22px 16px 50px;
+    }
+
+    .back-arrow {
+        width: 36px;
+        height: 36px;
+
+        margin-bottom: 30px;
+    }
+
+    .checkout-title {
+        font-size: 26px;
+
+        margin-bottom: 22px;
+    }
+
+    .checkout-tabs {
+        gap: 20px;
+
+        margin-bottom: 28px;
+    }
+
+    .checkout-tabs .tab {
+        font-size: 10px;
+    }
+
+    .form-section {
+        margin-bottom: 26px;
+    }
+
+    .field-row {
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+    .field-row input {
+        width: 100%;
+    }
+
+    .checkout-form input,
+    .checkout-form select {
+        height: 46px;
+    }
+
+    .shipping-btn {
+        height: 48px;
+    }
+
+    .order-summary {
+        padding: 20px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .checkout-wrap {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .checkout-tabs {
+        gap: 15px;
+    }
+
+    .checkout-tabs .tab {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+    }
+
+    .checkout-title {
+        font-size: 24px;
+    }
+
+    .order-summary {
+        padding: 18px;
+    }
+}

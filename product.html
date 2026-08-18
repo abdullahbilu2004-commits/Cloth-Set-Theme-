@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ProStyle.css">
+    <title>Product Page Clothing</title>
+
+</head>
+<body>
+
+     <!-- Navbar -->
+    <nav class="navbar">
+
+        <!-- Menu Icon -->
+        <div class="menu-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Collections</a>
+            <a href="#">New</a>
+        </div>
+
+        <!-- Logo -->
+        <div class="logo">
+            <a href="#">◆</a>
+        </div>
+
+        <!-- Navbar Actions -->
+        <div class="nav-actions">
+
+            <a href="#" class="action-icon">◷</a>
+
+            <a href="#" class="cart">
+                Cart
+                <span>◉</span>
+            </a>
+
+            <a href="#" class="action-icon">♙</a>
+
+        </div>
+
+    </nav>
+
+   <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    
+    <!-- =========================
+         MAIN WRAPPER
+    ========================== -->
+
+    <div class="wrap">
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="filters">
+
+                <h2>Filters</h2>
+
+                <!-- Size -->
+                <div class="filter-group">
+
+                    <h3>Size</h3>
+
+                    <div class="sizes">
+                        <button>XS</button>
+                        <button>S</button>
+                        <button>M</button>
+                        <button>L</button>
+                        <button>XL</button>
+                        <button>2X</button>
+                    </div>
+
+                </div>
+
+
+                <!-- Availability -->
+                <div class="filter-group">
+
+                    <h3>Availability</h3>
+
+                    <div class="avail">
+
+                        <label>
+                            <input type="checkbox">
+                            Availability
+                            <span><b>(450)</b></span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Out of Stock
+                            <span>(18)</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Other Filters -->
+
+                <div class="filter-group plain-group">
+                    <h3>Category</h3>
+                </div>
+
+                <div class="filter-group plain-group">
+                    <h3>Colors</h3>
+                </div>
+
+                <div class="filter-group plain-group">
+                    <h3>Price Range</h3>
+                </div>
+
+                <div class="filter-group plain-group">
+                    <h3>Collections</h3>
+                </div>
+
+                <div class="filter-group plain-group">
+                    <h3>Tags</h3>
+                </div>
+
+                <div class="filter-group plain-group">
+                    <h3>Ratings</h3>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =========================
+             MAIN PRODUCTS
+        ========================== -->
+
+        <main class="main" id="grid-view">
+
+            <div class="crumb">
+                Home / <b>Products</b>
+            </div>
+
+            <div class="page-title">
+                PRODUCTS
+            </div>
+
+
+            <!-- Search -->
+
+            <div class="search-row">
+
+                <div class="search-box">
+
+                    <span class="icon">⚲</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Category Chips -->
+
+            <div class="chip-grid">
+
+                <div class="chip">New</div>
+                <div class="chip">Shirts</div>
+                <div class="chip">Polo Shirts</div>
+                <div class="chip">Shorts</div>
+                <div class="chip">Suits</div>
+                <div class="chip">Best Sellers</div>
+                <div class="chip">T-Shirts</div>
+                <div class="chip">Jeans</div>
+                <div class="chip">Jackets</div>
+                <div class="chip">Coats</div>
+
+            </div>
+
+
+            <!-- =========================
+                 PRODUCT GRID
+            ========================== -->
+
+            <div class="grid" id="productGrid">
+
+
+                <!-- =========================
+                     PRODUCT 1
+                ========================== -->
+
+                <a href="ProDetail.html" class="card-link">
+
+                    <div class="card"
+                        data-name="Basic Slim Fit T-Shirt"
+                        data-cat="Cotton T Shirt"
+                        data-price="199"
+                        data-desc="A wardrobe essential cut in soft breathable cotton with a clean slim fit."
+                        data-colors="#e8dcc4,#3a3a3a,#9aa89c"
+                        data-images="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700&q=80">
+
+                        <div class="thumb">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700&q=80"
+                                alt="Basic Slim Fit T-Shirt"
+                            >
+
+                        </div>
+
+                        <div class="meta">
+
+                            <div class="cat">
+                                Cotton T Shirt <b>+5</b>
+                            </div>
+
+                            <div class="name-row">
+
+                                <div class="name">
+                                    Basic Slim Fit T-Shirt
+                                </div>
+
+                            </div>
+
+                            <div class="price">
+                                $ 199
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+                <!-- =========================
+                     PRODUCT 2
+                ========================== -->
+
+                <a href="ProDetail.html" class="card-link">
+
+                    <div class="card"
+                        data-name="Basic Heavy Weight T-Shirt"
+                        data-cat="Crewneck T Shirt"
+                        data-price="199"
+                        data-desc="Oversized silhouette built from heavyweight cotton jersey for structure and drape."
+                        data-colors="#2b2b2b,#6b5b4d,#c9c2b4"
+                        data-images="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&q=80">
+
+                        <div class="thumb">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&q=80"
+                                alt="Basic Heavy Weight T-Shirt"
+                            >
+
+                        </div>
+
+                        <div class="meta">
+
+                            <div class="cat">
+                                Crewneck T Shirt <b>+6</b>
+                            </div>
+
+                            <div class="name-row">
+
+                                <div class="name">
+                                    Basic Heavy Weight T-Shirt
+                                </div>
+
+                            </div>
+
+                            <div class="price">
+                                $ 199
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+                <!-- =========================
+                     PRODUCT 3
+                ========================== -->
+
+                <a href="ProDetail.html" class="card-link">
+
+                    <div class="card"
+                        data-name="Full Sleeve Zipper"
+                        data-cat="Cotton T Shirt"
+                        data-price="199"
+                        data-desc="An abstract camouflage print shirt with a relaxed collar and full button placket."
+                        data-colors="#1a1a1a,#8a8a8a,#4a5a44"
+                        data-images="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=700&q=80">
+
+                        <div class="thumb">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=700&q=80"
+                                alt="Full Sleeve Zipper"
+                            >
+
+                        </div>
+
+                        <div class="meta">
+
+                            <div class="cat">
+                                Cotton T Shirt
+                            </div>
+
+                            <div class="name-row">
+
+                                <div class="name">
+                                    Full Sleeve Zipper
+                                </div>
+
+                            </div>
+
+                            <div class="price">
+                                $ 199
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+                <!-- =========================
+                     PRODUCT 4
+                ========================== -->
+
+                <a href="ProDetail.html" class="card-link">
+
+                    <div class="card"
+                        data-name="Utility Cargo Tee"
+                        data-cat="Cotton T Shirt"
+                        data-price="219"
+                        data-desc="An olive-toned tee with a rugged, utilitarian feel."
+                        data-colors="#5c5c4a,#2b2b2b,#8a8a8a"
+                        data-images="https://images.unsplash.com/photo-1618354691792-d1d42acfd860?w=700&q=80">
+
+                        <div class="thumb">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1618354691792-d1d42acfd860?w=700&q=80"
+                                alt="Utility Cargo Tee"
+                            >
+
+                        </div>
+
+                        <div class="meta">
+
+                            <div class="cat">
+                                Cotton T Shirt
+                            </div>
+
+                            <div class="name-row">
+
+                                <div class="name">
+                                    Utility Cargo Tee
+                                </div>
+
+                            </div>
+
+                            <div class="price">
+                                $ 219
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+                <!-- =========================
+                     PRODUCT 5
+                ========================== -->
+
+                <a href="ProDetail.html" class="card-link">
+
+                    <div class="card"
+                        data-name="Classic Crew Tee"
+                        data-cat="Cotton T Shirt"
+                        data-price="189"
+                        data-desc="A timeless crewneck tee made from combed cotton."
+                        data-colors="#1a1a1a,#3a3a3a,#c9c2b4"
+                        data-images="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=700&q=80">
+
+                        <div class="thumb">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=700&q=80"
+                                alt="Classic Crew Tee"
+                            >
+
+                        </div>
+
+                        <div class="meta">
+
+                            <div class="cat">
+                                Cotton T Shirt
+                            </div>
+
+                            <div class="name-row">
+
+                                <div class="name">
+                                    Classic Crew Tee
+                                </div>
+
+                            </div>
+
+                            <div class="price">
+                                $ 189
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+                <!-- =========================
+                     PRODUCT 6
+                ========================== -->
+
+                <a href="ProDetail.html" class="card-link">
+
+                    <div class="card"
+                        data-name="Steel Blue Tee"
+                        data-cat="Cotton T Shirt"
+                        data-price="199"
+                        data-desc="Dyed in a muted steel-blue tone, this tee is finished with a ribbed collar."
+                        data-colors="#5b7c99,#2b2b2b,#8a8a8a"
+                        data-images="https://images.unsplash.com/photo-1622470953794-aa9c70b0fb9d?w=700&q=80">
+
+                        <div class="thumb">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1622470953794-aa9c70b0fb9d?w=700&q=80"
+                                alt="Steel Blue Tee"
+                            >
+
+                        </div>
+
+                        <div class="meta">
+
+                            <div class="cat">
+                                Cotton T Shirt
+                            </div>
+
+                            <div class="name-row">
+
+                                <div class="name">
+                                    Steel Blue Tee
+                                </div>
+
+                            </div>
+
+                            <div class="price">
+                                $ 199
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- Existing JS -->
+    <script src="script.js"></script>
+</body>
+</html>

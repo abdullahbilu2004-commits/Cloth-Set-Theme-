@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abstract Print Shirt | Store</title>
+
+    <link rel="stylesheet" href="ProDetail.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         NAVBAR
+    ========================================= -->
+
+    <nav class="navbar">
+
+        <div class="menu-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Collections</a>
+            <a href="#">New</a>
+        </div>
+
+        <div class="logo">
+            <a href="#">◆</a>
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="#" class="action-icon">◷</a>
+
+            <a href="#" class="cart">
+                Cart
+                <span>◉</span>
+            </a>
+
+            <a href="#" class="action-icon">♙</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =========================================
+         PRODUCT DETAIL
+    ========================================= -->
+
+    <main class="pdp-wrap">
+
+        <div class="pdp-grid">
+
+            <!-- LEFT: Gallery -->
+
+            <div class="pdp-gallery">
+
+                <div class="pdp-main-image">
+
+                    <img
+                        id="mainImage"
+                        src="https://images.unsplash.com/photo-1618354691792-d1d42acfd860?w=900&q=80"
+                        alt="Abstract Print Shirt"
+                    >
+
+                </div>
+
+
+                <div class="pdp-thumbs" id="thumbList">
+
+                    <img
+                        class="active"
+                        data-src="https://images.unsplash.com/photo-1618354691792-d1d42acfd860?w=900&q=80"
+                        src="https://images.unsplash.com/photo-1618354691792-d1d42acfd860?w=200&q=80"
+                        alt="thumb 1"
+                    >
+
+                    <img
+                        data-src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=900&q=80"
+                        src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=200&q=80"
+                        alt="thumb 2"
+                    >
+
+                    <img
+                        data-src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=900&q=80"
+                        src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=200&q=80"
+                        alt="thumb 3"
+                    >
+
+                    <img
+                        data-src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=900&q=80"
+                        src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=200&q=80"
+                        alt="thumb 4"
+                    >
+
+                    <img
+                        data-src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=900&q=80"
+                        src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=200&q=80"
+                        alt="thumb 5"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: Product Info -->
+
+            <aside class="pdp-info-card">
+
+                <button
+                    class="wishlist-btn"
+                    id="wishlistBtn"
+                    aria-label="Add to wishlist"
+                >
+                    &#9825;
+                </button>
+
+
+                <h1 class="pdp-name">
+                    Abstract Print Shirt
+                </h1>
+
+                <div class="pdp-price">
+                    $99
+                </div>
+
+                <div class="pdp-mrp">
+                    MRP incl. of all taxes
+                </div>
+
+
+                <p class="pdp-desc">
+                    Relaxed-fit shirt. Camp collar and short sleeves.
+                    Button-up front.
+                </p>
+
+
+                <!-- COLOR -->
+
+                <div class="pdp-block">
+
+                    <h4>Color</h4>
+
+                    <div class="pdp-swatches" id="colorSwatches">
+
+                        <span
+                            class="swatch"
+                            style="background:#d8d5cf"
+                            data-color="Light Grey"
+                        ></span>
+
+                        <span
+                            class="swatch"
+                            style="background:#9b9b9b"
+                            data-color="Grey"
+                        ></span>
+
+                        <span
+                            class="swatch active"
+                            style="background:#1a1a1a"
+                            data-color="Black"
+                        ></span>
+
+                        <span
+                            class="swatch"
+                            style="background:#a9d8cf"
+                            data-color="Mint"
+                        ></span>
+
+                        <span
+                            class="swatch"
+                            style="background:#f3f2ef; border:1px solid #ddd"
+                            data-color="White"
+                        ></span>
+
+                        <span
+                            class="swatch"
+                            style="background:#b9c3ea"
+                            data-color="Lavender"
+                        ></span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SIZE -->
+
+                <div class="pdp-block">
+
+                    <h4>Size</h4>
+
+                    <div class="pdp-sizes" id="sizeButtons">
+
+                        <button>XS</button>
+                        <button>S</button>
+                        <button class="active">M</button>
+                        <button>L</button>
+                        <button>XL</button>
+                        <button>2X</button>
+
+                    </div>
+
+                    <div class="pdp-size-links">
+
+                        <a href="#">Find your size</a>
+
+                        <span>|</span>
+
+                        <a href="#">Measurement guide</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ADD BUTTON -->
+
+                <a
+                    href="Checkout.html"
+                    class="pdp-add-btn"
+                    id="addBtn"
+                >
+                    Add
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
